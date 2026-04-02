@@ -1,0 +1,12 @@
+jupyterlab
+gdown
+holidays
+lightgbm
+matplotlib
+numpy
+pandas
+pyarrow
+requests
+scikit-learn
+seaborn
+xgboost

@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.codex
+
+data/*.parquet
+data/**/*.parquet
+
+private_materials/
+*.pdf
+
+models/
+artifacts/
+submissions/
